@@ -1,0 +1,7 @@
+simple-jenkins-project/
+ ├── src/
+ │   └── main/java/Hello.java
+ ├── src/
+ │   └── test/java/HelloTest.java
+ ├── pom.xml
+ └── Jenkinsfile
